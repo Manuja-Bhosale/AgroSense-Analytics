@@ -470,12 +470,6 @@ END AS severity
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
-
----
-
 ## 🙏 Acknowledgements
 
 - [FAO-56 Penman-Monteith Reference](http://www.fao.org/3/x0490e/x0490e00.htm) — ET₀ formula reference
